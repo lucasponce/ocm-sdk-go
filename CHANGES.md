@@ -3,6 +3,42 @@
 This document describes the relevant changes between releases of the OCM API
 SDK.
 
+## 0.1.2 Dec 22 2026
+
+- ROSAENG-76047 | chore: introduce boilerplate and add Focaccia ownership
+- chore: bump version to v0.1.522
+- chore: bump ocm-api-model to v0.0.474
+- docs: add breaking change guidance to CONTRIBUTING.md and AGENTS.md
+- chore: bump version to v0.1.521
+- ROSAENG-74988 | feat: regenerate and release Phase-2 cluster autoscaler configurations
+- chore: bump version to v0.1.520
+- chore: bump ocm-api-model to v0.0.472
+- chore: bump version to v0.1.519
+- ROSAENG-65577 | fix: PQC: Enforce MinVersion TLS 1.3 with opt-out (Phase 4)
+- chore: bump ocm-api-model to v0.0.471
+- chore: bump version to v0.1.518
+- ROSAENG-65575 | fix: Make JWKS parseKey() algorithm-agile
+- chore: bump version to v0.1.517
+- chore: bump version to v0.1.516
+- chore: bump ocm-api-model to v0.0.470
+- ROSAENG-65574 | fix: change hardcoded InsecureSkipVerify in OAuth2 auth code flow
+- chore: bump version to v0.1.515
+- chore: bump ocm-api-model to v0.0.469
+- chore: bump version to v0.1.514
+- ROSAENG-65574 | fix: restrict JWT signing methods via ValidMethods
+- docs: update CONTRIBUTING.md with new automated release workflow
+- chore: bump version to v0.1.513
+- ROSAENG-62396 | test: trigger automate sdk release
+- ROSAENG-62396 | fix: automate sdk release - edge case address
+- ROSAENG-62396 | fix: automate sdk release - edge case address
+- ROSAENG-62396 | fix: automate sdk release
+- chore: bump version to v0.1.512
+- chore: bump ocm-api-model to v0.0.468
+- fix: pin golang version for linting to go.mod version we use for ocm-lint binary
+- chore: bump version to v0.1.511
+- chore: bump ocm-api-model to v0.0.466
+
+
 ## 0.1.522 Nov 17 2026
 
 - chore: bump ocm-api-model to v0.0.474
